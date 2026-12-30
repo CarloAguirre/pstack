@@ -4,6 +4,12 @@ This is a Claude-Code port of [`pstack`](https://github.com/cursor/plugins/tree/
 
 pstack is a set of rigorous engineering-workflow skills — `poteto-mode`'s playbooks, the twenty-three principle skills, review and investigation skills (`how`, `why`, `interrogate`, `architect`, `arena`, `swarm`, ...), and the `poteto-agent` / `Comment Sicko` subagents. See `docs/guide/README.md` for the full getting-started guide (also ported from upstream) and the top-level skill/agent files for what each one does.
 
+## KambIA project chat
+
+This fork adds [`kambia-orchestrator`](skills/kambia-orchestrator/SKILL.md) for the KambIA project chat. The skill turns the authorized Kora EDT, execution state, and verified evidence into status answers and reviewable proposals, borrowing Pstack playbooks when they are available. The host must provide fresh project context and enforce its own proposal and execution permissions; installing the skill alone does not connect Kora or dispatch workers.
+
+The KambIA integration can pin the skill file to an exact Git revision and digest. The Claude Code/Codex plugin manifests use version 1.3.0 so caches can distinguish the added skill. The MCP content bundle is regenerated for consistency; this does not publish or deploy the server.
+
 ## Provenance and what changed from upstream
 
 This port keeps the methodology, playbooks, and principles content verbatim — that's the valuable part. What changed is the plugin-runtime plumbing that's specific to Cursor:
