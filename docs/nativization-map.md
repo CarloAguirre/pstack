@@ -8,6 +8,8 @@ upstream `cursor/plugins@0.15.2` exactly — nothing was dropped in the port. Ev
 gap below is a *Cursor-coupled instruction inside a feature that is present*, not
 a missing feature.
 
+This audit describes the upstream port. The fork-specific [KambIA orchestrator](../skills/kambia-orchestrator/SKILL.md) is an additive skill, not a new upstream item or proof of tool availability on any host.
+
 **Scope.** 47 distinct files under `skills/`, `agents/`, `automations/`, `docs/`
 carry at least one Cursor-coupled reference.
 
